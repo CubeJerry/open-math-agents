@@ -1,0 +1,261 @@
+{
+  "targets": [
+    "SignedLowerBound",
+    "HeightPatching"
+  ],
+  "local_module_order": [
+    "StepCells",
+    "LayerGeometryCore",
+    "IntegerWraps",
+    "SixWidthsAngular",
+    "SixWidthsNoUp",
+    "StepProfile",
+    "SignedUpperExclusion",
+    "SignedStepProfile",
+    "SignedNumerators",
+    "SignedRationalProfile",
+    "PiecewiseSums",
+    "SignedCounts",
+    "ClaimGeometryPinned",
+    "BlockCertificate",
+    "LayerGeometry",
+    "AsymptoticCertificate",
+    "GridDensity",
+    "SignedRectangles",
+    "SignedCoordinates",
+    "SignedMembership",
+    "LargeSigmaCard",
+    "SignedCardinality",
+    "SignedCells",
+    "RothBridge",
+    "SignedLowerBound",
+    "HeightPatching"
+  ],
+  "external_imports": [
+    "FormalConjecturesForMathlib.Combinatorics.AP.Basic",
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Group.Int.Defs",
+    "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+    "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+    "Mathlib.Data.Finset.Range",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Tactic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring"
+  ],
+  "source_files": [
+    {
+      "module": "StepCells",
+      "file": "StepCells.lean",
+      "sha256": "e23c7730a6fca59663f890f5388abc47dba0c8752cd3dbe1b7575cc646a40011",
+      "origin": "round2"
+    },
+    {
+      "module": "LayerGeometryCore",
+      "file": "LayerGeometryCore.lean",
+      "sha256": "ba762bb9dc2bb077ee0ab4c115cff1edcd205a51b4468d5bde21a6903a87aad3",
+      "origin": "round2"
+    },
+    {
+      "module": "IntegerWraps",
+      "file": "IntegerWraps.lean",
+      "sha256": "4820501fe02211001d8f734a3b8cfb32c184321e327bf34dd50b21bd0c854374",
+      "origin": "round2"
+    },
+    {
+      "module": "SixWidthsAngular",
+      "file": "SixWidthsAngular.lean",
+      "sha256": "f42362a056d3e263c785a5c1f8bebcd13850e90f53ec4b293d24193a4127e185",
+      "origin": "round2"
+    },
+    {
+      "module": "SixWidthsNoUp",
+      "file": "SixWidthsNoUp.lean",
+      "sha256": "9c248b72bdfc863f3c806ee2636458e401cdf65387caa778f5f46e7dce8d5690",
+      "origin": "round2"
+    },
+    {
+      "module": "StepProfile",
+      "file": "StepProfile.lean",
+      "sha256": "d90dd16a00f6b00a8fdd3d648da3be172877b9cc923d5580d98dcd195fae1c51",
+      "origin": "round2"
+    },
+    {
+      "module": "SignedUpperExclusion",
+      "file": "SignedUpperExclusion.lean",
+      "sha256": "557572fe8517275d030eb2a2e99f9bd0ed23353920667b312c8724a3a7ce063d",
+      "origin": "round2"
+    },
+    {
+      "module": "SignedStepProfile",
+      "file": "SignedStepProfile.lean",
+      "sha256": "7a4d9863788b58d0fc63679c961689ef32392adc262fab2fb29a9eca13f8b70f",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedNumerators",
+      "file": "SignedNumerators.lean",
+      "sha256": "20c2a5134bd43286ba462c27e1b10c9ad77c48dbd2522c8c7e1d6f04c3184496",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedRationalProfile",
+      "file": "SignedRationalProfile.lean",
+      "sha256": "ed809d8d16afd4badb18cd1a69a8a863fe0c8813886ca7dd98034268c207167a",
+      "origin": "round3"
+    },
+    {
+      "module": "PiecewiseSums",
+      "file": "PiecewiseSums.lean",
+      "sha256": "a4ef4bed8d3665a4bfa0bd440e0371e84f6195693610d4e6728d7e3fff05e051",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedCounts",
+      "file": "SignedCounts.lean",
+      "sha256": "a830ddd35c4f19343b3abc22feb0cb2c4d8c25cacb52d6554bb31722cc666a4f",
+      "origin": "round3"
+    },
+    {
+      "module": "ClaimGeometryPinned",
+      "file": "ClaimGeometryPinned.lean",
+      "sha256": "5e0f94c2b0ea45f8401dae5a4a2b39b08550c563c94c2933a34a7f7cb659288f",
+      "origin": "round2"
+    },
+    {
+      "module": "BlockCertificate",
+      "file": "BlockCertificate.lean",
+      "sha256": "7dc8905797c4bbc331d4cba29bc54c62f27e22b5f4578f0354f21fd57a1b57c0",
+      "origin": "round2"
+    },
+    {
+      "module": "LayerGeometry",
+      "file": "LayerGeometry.lean",
+      "sha256": "d04ca464b81ba6de4b1addf24aaf7c9f8c2cb3cbf542a3b5452e97481b0e6833",
+      "origin": "round2"
+    },
+    {
+      "module": "AsymptoticCertificate",
+      "file": "AsymptoticCertificate.lean",
+      "sha256": "6712250752e4d99385aee618a4ed02722081171aec5ca85a7ca5029c7f15ae96",
+      "origin": "round2"
+    },
+    {
+      "module": "GridDensity",
+      "file": "GridDensity.lean",
+      "sha256": "983948046ec2ab049a50235f6bb3b96d8b4729ed9b5f49a484e017739fbb8ead",
+      "origin": "round2"
+    },
+    {
+      "module": "SignedRectangles",
+      "file": "SignedRectangles.lean",
+      "sha256": "e72cec73d6fa89589d17cf85373b97b1c71e0a9c1ddefb8f0146eeca724c43a1",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedCoordinates",
+      "file": "SignedCoordinates.lean",
+      "sha256": "c59570326b0bbbb9ef7ebe23992d36ee7c17c85ec212cd5e8ad936cd0bb619b7",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedMembership",
+      "file": "SignedMembership.lean",
+      "sha256": "646eb0db2a23657179e846b7883cdecdccececbe394b506d598842c8c8704851",
+      "origin": "round3"
+    },
+    {
+      "module": "LargeSigmaCard",
+      "file": "LargeSigmaCard.lean",
+      "sha256": "11c0f21cb91ed20864a304888ff1c7c1d9fa2e9197ecba3a10d55a0c7f6a8ed8",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedCardinality",
+      "file": "SignedCardinality.lean",
+      "sha256": "3c236781c80a37fd1980eb09f0274651246c02caae207dad4c0bd15749a95410",
+      "origin": "round3"
+    },
+    {
+      "module": "SignedCells",
+      "file": "SignedCells.lean",
+      "sha256": "69c28ab9f5df1e304ee688bdd7c9ccafa67c632574e767e9020f9e9d7b6b7de8",
+      "origin": "round3"
+    },
+    {
+      "module": "RothBridge",
+      "file": "RothBridge.lean",
+      "sha256": "7cae7bb283ca187bb5cc9ef735aa778e24dbced1df40ad35443360531fe0f305",
+      "origin": "round2"
+    },
+    {
+      "module": "SignedLowerBound",
+      "file": "SignedLowerBound.lean",
+      "sha256": "4ff14024a0a5645d83660c0ebbd566130ff4a531ec67d5820076ad8a1ea21c94",
+      "origin": "round3"
+    },
+    {
+      "module": "HeightPatching",
+      "file": "HeightPatching.lean",
+      "sha256": "bdb0ca9e7f80699b1e1ba115fae17f6c1cbef945f3d6a70f315a140f3a7d7c11",
+      "origin": "round3"
+    }
+  ],
+  "additional_pinned_source": {
+    "module": "FormalConjecturesForMathlib.Combinatorics.AP.Basic",
+    "file": "FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean",
+    "sha256": "62f0a0987d49c5dbfd7b4f82a4f3dd4faba7ad545c676df06d0cda009567b5c3",
+    "origin_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "full_module_order": [
+    "FormalConjecturesForMathlib.Combinatorics.AP.Basic",
+    "StepCells",
+    "LayerGeometryCore",
+    "IntegerWraps",
+    "SixWidthsAngular",
+    "SixWidthsNoUp",
+    "StepProfile",
+    "SignedUpperExclusion",
+    "SignedStepProfile",
+    "SignedNumerators",
+    "SignedRationalProfile",
+    "PiecewiseSums",
+    "SignedCounts",
+    "ClaimGeometryPinned",
+    "BlockCertificate",
+    "LayerGeometry",
+    "AsymptoticCertificate",
+    "GridDensity",
+    "SignedRectangles",
+    "SignedCoordinates",
+    "SignedMembership",
+    "LargeSigmaCard",
+    "SignedCardinality",
+    "SignedCells",
+    "RothBridge",
+    "SignedLowerBound",
+    "HeightPatching"
+  ],
+  "external_cached_imports": [
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Group.Int.Defs",
+    "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+    "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+    "Mathlib.Data.Finset.Range",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Tactic",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring"
+  ]
+}

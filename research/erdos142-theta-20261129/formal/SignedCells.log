@@ -1,0 +1,7 @@
+'Erdos142BlockCertificate.SignedRational.LargeMesh.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142BlockCertificate.SignedRational.LargeMesh.cellIndex_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos142BlockCertificate.SignedRational.LargeMesh.density_30409' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

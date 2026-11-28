@@ -1,0 +1,3 @@
+'Erdos142BlockCertificate.SignedRational.LargeMesh.cellCoords_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

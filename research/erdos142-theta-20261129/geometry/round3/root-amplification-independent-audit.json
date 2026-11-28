@@ -1,0 +1,12 @@
+{
+  "source_sha256": "6a1776e14d1a7b4c47833a23bfa06bf2d2865fc8c798ec8de55f3b92dbeead50",
+  "rectangles_disjoint": true,
+  "recomputed_joint_areas": 17,
+  "gain": "231590243/16000000000000",
+  "base": "258047180709107019/848528000000000000",
+  "target": "6082231/20000000",
+  "base_margin_after_12_over_n": "15400524683/848528000000000000",
+  "explicit_even_outer_dimension": 516989652,
+  "explicit_total_dimension": 1033979304,
+  "proof": "Even filtering gives factor 2^(-17); split d into17 even groups and apply Bernoulli."
+}

@@ -1,0 +1,158 @@
+{
+  "lean": "Lean 4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "flags": [
+    "-j1",
+    "-DwarningAsError=true"
+  ],
+  "description": "Per-module pinned local compilation. Root will perform the fresh isolated replay. All audited declarations use only propext, Classical.choice, Quot.sound.",
+  "modules": [
+    {
+      "module": "SignedStepProfile",
+      "source_sha256": "7a4d9863788b58d0fc63679c961689ef32392adc262fab2fb29a9eca13f8b70f",
+      "log_sha256": "3c5237b0038e6abfddd70184fad479cf20d96d2809d1ad3560d1d38e1443dae3",
+      "imports": [
+        "StepProfile",
+        "SignedUpperExclusion"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.signedProfileGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.signed_profile_no_upward' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.signed_profile_angular_or_separated' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    },
+    {
+      "module": "SignedNumerators",
+      "source_sha256": "20c2a5134bd43286ba462c27e1b10c9ad77c48dbd2522c8c7e1d6f04c3184496",
+      "log_sha256": "169bc250fb9a46b20e9112c5c8fa9f10ced81c23f054afcfb0138b007b778ea6",
+      "imports": [
+        "StepCells"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.lower_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.upper_numerators' depends on axioms: [propext, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.ll_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.lh_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.Mnum_piecewise' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "module": "SignedRationalProfile",
+      "source_sha256": "ed809d8d16afd4badb18cd1a69a8a863fe0c8813886ca7dd98034268c207167a",
+      "log_sha256": "011417e62eaf373e07862d3ae215ad0d594a2c05eabba8d337dc9cc3be26aa94",
+      "imports": [
+        "SignedStepProfile",
+        "SignedNumerators"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.widths_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "PiecewiseSums",
+      "source_sha256": "a4ef4bed8d3665a4bfa0bd440e0371e84f6195693610d4e6728d7e3fff05e051",
+      "log_sha256": "2cebd571a11df7833d82e65e0c3ec0c0d52b3ff113c437a35032dfc747ec144d",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Group.Int.Defs",
+        "Mathlib.Data.Finset.Range",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Lean.Elab.Tactic.Omega"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.twice_sum_piecewise_affine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "SignedCounts",
+      "source_sha256": "a830ddd35c4f19343b3abc22feb0cb2c4d8c25cacb52d6554bb31722cc666a4f",
+      "log_sha256": "309c84af58acb02d09b109b134858a3f35c36531f013de8a480cdd3495c135f9",
+      "imports": [
+        "SignedNumerators",
+        "PiecewiseSums",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.totalColumnsInt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.columnCount_1000' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "SignedRectangles",
+      "source_sha256": "e72cec73d6fa89589d17cf85373b97b1c71e0a9c1ddefb8f0146eeca724c43a1",
+      "log_sha256": "ad3b7ca3ccf24cc2f88410d744c7df76da52164e8d3aaa07c360cb1669f26a9f",
+      "imports": [
+        "SignedRationalProfile",
+        "SignedCounts",
+        "GridDensity"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.LargeMesh.lower_rectangle_mem' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Erdos142BlockCertificate.SignedRational.LargeMesh.positive_rectangle_mem' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Erdos142BlockCertificate.SignedRational.LargeMesh.negative_rectangle_mem' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    },
+    {
+      "module": "SignedCoordinates",
+      "source_sha256": "c59570326b0bbbb9ef7ebe23992d36ee7c17c85ec212cd5e8ad936cd0bb619b7",
+      "log_sha256": "1d9ad5f04c4347923c04d9358bb13f1ff164d76d9a6357533466e0a9c327c327",
+      "imports": [
+        "SignedRectangles"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.LargeMesh.cellCoords_injective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    },
+    {
+      "module": "SignedMembership",
+      "source_sha256": "646eb0db2a23657179e846b7883cdecdccececbe394b506d598842c8c8704851",
+      "log_sha256": "277545eadb96240c5cbce2d5c7e695ca807c56b39b036ba406326bcf721dd1fd",
+      "imports": [
+        "SignedCoordinates"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.LargeMesh.cells_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.LargeMesh.cells' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "LargeSigmaCard",
+      "source_sha256": "11c0f21cb91ed20864a304888ff1c7c1d9fa2e9197ecba3a10d55a0c7f6a8ed8",
+      "log_sha256": "153be398f0a88f8ec0209312afb846eb809787c901b1f8243c9e5ab08bcb69ad",
+      "imports": [
+        "SignedCounts",
+        "GridDensity"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.card_three_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.natCard_three_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.natCard_signed_rectangles' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    },
+    {
+      "module": "SignedCardinality",
+      "source_sha256": "3c236781c80a37fd1980eb09f0274651246c02caae207dad4c0bd15749a95410",
+      "log_sha256": "ccedf860481534069be12ab6b625b29e62c98f3061638d2bd89d7f5c9dd02758",
+      "imports": [
+        "SignedMembership",
+        "LargeSigmaCard"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.LargeMesh.cellIndex_card' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    },
+    {
+      "module": "SignedCells",
+      "source_sha256": "69c28ab9f5df1e304ee688bdd7c9ccafa67c632574e767e9020f9e9d7b6b7de8",
+      "log_sha256": "cea4441af462a4fb00acf5f88bd45ebf9323c8051b0cc68c52757c0b312ca3aa",
+      "imports": [
+        "SignedCardinality"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142BlockCertificate.SignedRational.LargeMesh.cells' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142BlockCertificate.SignedRational.LargeMesh.cellIndex_card' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Erdos142BlockCertificate.SignedRational.LargeMesh.density_30409' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    },
+    {
+      "module": "SignedLowerBound",
+      "source_sha256": "4ff14024a0a5645d83660c0ebbd566130ff4a531ec67d5820076ad8a1ea21c94",
+      "log_sha256": "229edbf03f138ea59406a1c4bdc0e35980ff4b3cce8c46cc6e5b5129f8e000d1",
+      "imports": [
+        "SignedCells",
+        "RothBridge"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142SignedLowerBound.r_three_eventual_of_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142SignedLowerBound.r_three_eventual_epsilon' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142SignedLowerBound.leading_constant_lt_three_tenths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "module": "HeightPatching",
+      "source_sha256": "bdb0ca9e7f80699b1e1ba115fae17f6c1cbef945f3d6a70f315a140f3a7d7c11",
+      "log_sha256": "d2538f72e2bd8ded16103b7a583c0208ecb5fc6d5daf29fa87bf1bdd7d5a9c3e",
+      "imports": [
+        "LayerGeometryCore",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Ring"
+      ],
+      "compiled": true,
+      "axiom_audit": "'Erdos142HeightPatching.height_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142HeightPatching.height_gap_of_negative_carry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142HeightPatching.patch_potentials' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142HeightPatching.patch_from_cell_indices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142HeightPatching.patchedPotential_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142HeightPatching.patchedPotential_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  ]
+}

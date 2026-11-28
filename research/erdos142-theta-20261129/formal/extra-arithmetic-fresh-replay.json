@@ -1,0 +1,103 @@
+[
+  {
+    "module": "FourDimensionalArithmetic",
+    "status": "passed",
+    "seconds": 4.455,
+    "source_sha256": "3133f8bf3e63e2353d15f6a07380c993b71c19fcc2907eab7d4ad8815a29c4ef",
+    "axiom_audits": {
+      "Erdos142FourDimensionalArithmetic.shoelace_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142FourDimensionalArithmetic.gain_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142FourDimensionalArithmetic.gain_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142FourDimensionalArithmetic.volume_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142FourDimensionalArithmetic.ideal_volume_gt_target": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142FourDimensionalArithmetic.target_gt_product_optimum_squared": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142FourDimensionalArithmetic.ideal_volume_gt_product_optimum_squared": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  {
+    "module": "AmplifiedArithmetic",
+    "status": "passed",
+    "seconds": 3.792,
+    "source_sha256": "7f7bf1432922acad3c83d641b8da23c6d82447d4360015127f4b042d0be28351",
+    "axiom_audits": {
+      "Erdos142AmplifiedArithmetic.selected_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.bin_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.bin_bounds_real": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.bin_widths": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.total_gain_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.gain_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.effective_base_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.target_lt_effective_base": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.rhoStar_lt_target": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Erdos142AmplifiedArithmetic.rhoStar_lt_effective_base": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+]

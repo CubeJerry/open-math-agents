@@ -1,0 +1,6 @@
+'Erdos142HeightPatching.height_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142HeightPatching.height_gap_of_negative_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142HeightPatching.patch_potentials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142HeightPatching.patch_from_cell_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142HeightPatching.patchedPotential_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142HeightPatching.patchedPotential_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

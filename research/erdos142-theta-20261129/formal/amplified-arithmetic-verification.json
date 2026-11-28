@@ -1,0 +1,15 @@
+{
+  "module": "AmplifiedArithmetic",
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "flags": [
+    "-j1",
+    "-DwarningAsError=true"
+  ],
+  "source_sha256": "7f7bf1432922acad3c83d641b8da23c6d82447d4360015127f4b042d0be28351",
+  "input_sha256": "d7df3ac4212db748aafddc29feb9ac24b5d6ece7b9a0cb5f02be8c1e61f2b38a",
+  "underlying_source_certificate_sha256": "6a1776e14d1a7b4c47833a23bfa06bf2d2865fc8c798ec8de55f3b92dbeead50",
+  "compiled": true,
+  "scope": "Arithmetic only: all 17 q_i are positive and q_i^2<J_i (also as real inequalities); bin widths; exact sum of width*(q_i-mean_i); effective base identity; strict comparison B>6082231/20000000>rho*. Supplied areas, mean capacities, pairing construction, prefactor, and asymptotic transfer are not geometrically formalized by this module.",
+  "audit": "'Erdos142AmplifiedArithmetic.selected_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.bin_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.bin_bounds_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.bin_widths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.total_gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.gain_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.effective_base_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.target_lt_effective_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.rhoStar_lt_target' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142AmplifiedArithmetic.rhoStar_lt_effective_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

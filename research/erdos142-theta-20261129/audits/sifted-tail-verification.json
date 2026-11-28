@@ -1,0 +1,35 @@
+{
+  "q": 9,
+  "singer_set": [
+    0,
+    8,
+    11,
+    24,
+    28,
+    33,
+    34,
+    70,
+    72,
+    84
+  ],
+  "primitive_polynomial_low_coefficients": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "group_order": 1547,
+  "A_size": 30,
+  "D_size": 10,
+  "minimum_pair_level": "1547/300",
+  "T": "2",
+  "self_energy": "29393/3000",
+  "Lp_input_squared_p2": "29393/5400",
+  "cutoff_K": "8",
+  "sum_tail": "1067/900",
+  "difference_tail": "1067/450",
+  "weighted_tuple_bad_probability": "4/57",
+  "status": "all exact finite checks passed"
+}

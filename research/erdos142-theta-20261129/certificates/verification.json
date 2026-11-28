@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "arithmetic": "Python Fraction only",
+  "source_sha256": "6a1776e14d1a7b4c47833a23bfa06bf2d2865fc8c798ec8de55f3b92dbeead50",
+  "amplification_sha256": "d7df3ac4212db748aafddc29feb9ac24b5d6ece7b9a0cb5f02be8c1e61f2b38a",
+  "source_height_cells": 206,
+  "source_rectangles": 239,
+  "source_minimum_gap": "1/5000000",
+  "ll_height_incidences": 1617,
+  "direct_ll_angular_checks": 3234,
+  "verified_bins": 17,
+  "base_area": "206427919027/678822400000",
+  "base_gain": "231590243/16000000000000",
+  "effective_base": "258047180709107019/848528000000000000",
+  "clean_target": "6082231/20000000",
+  "target_comparison_squared_margin": "171727069311/25000000000000",
+  "finite_outer_mesh": 1000000000000,
+  "conservative_effective_base_loss": "1/10000000000",
+  "explicit_outer_dimension": 516989652,
+  "explicit_torus_dimension": 1033979304,
+  "scope": "Exact finite geometric/arithmetic hypotheses; see RESULT.md for potential, pairing, and integer-transfer proofs."
+}

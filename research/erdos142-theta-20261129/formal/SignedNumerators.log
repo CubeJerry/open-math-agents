@@ -1,0 +1,5 @@
+'Erdos142BlockCertificate.SignedRational.lower_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142BlockCertificate.SignedRational.upper_numerators' depends on axioms: [propext, Quot.sound]
+'Erdos142BlockCertificate.SignedRational.ll_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142BlockCertificate.SignedRational.lh_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142BlockCertificate.SignedRational.Mnum_piecewise' depends on axioms: [propext, Quot.sound]

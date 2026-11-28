@@ -1,0 +1,13 @@
+{
+  "module": "FourDimensionalArithmetic",
+  "lean": "4.33.1",
+  "flags": [
+    "-j1",
+    "-DwarningAsError=true"
+  ],
+  "source_sha256": "3133f8bf3e63e2353d15f6a07380c993b71c19fcc2907eab7d4ad8815a29c4ef",
+  "input_sha256": "f1dbe911a8376679df25c117d0023d329597545efa3d1243b6680f7b3a2b830e",
+  "compiled": true,
+  "scope": "Arithmetic only: signed shoelace sum of supplied vertices, gain/volume identities, and strict comparisons. No geometric feasibility, measure, disjointness, finite-grid approximation or Roth transfer is proved by this module.",
+  "audit": "'Erdos142FourDimensionalArithmetic.shoelace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142FourDimensionalArithmetic.gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142FourDimensionalArithmetic.gain_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142FourDimensionalArithmetic.volume_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142FourDimensionalArithmetic.ideal_volume_gt_target' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142FourDimensionalArithmetic.target_gt_product_optimum_squared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Erdos142FourDimensionalArithmetic.ideal_volume_gt_product_optimum_squared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

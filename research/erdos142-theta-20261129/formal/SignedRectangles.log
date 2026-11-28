@@ -1,0 +1,9 @@
+'Erdos142BlockCertificate.SignedRational.LargeMesh.lower_rectangle_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos142BlockCertificate.SignedRational.LargeMesh.positive_rectangle_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos142BlockCertificate.SignedRational.LargeMesh.negative_rectangle_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

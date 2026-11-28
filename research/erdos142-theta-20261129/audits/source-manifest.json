@@ -1,0 +1,40 @@
+{
+  "retrieved_utc": "2026-11-28",
+  "openai_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "Pedro_commit": "322776e6200eb4b51079bc223be956ced125f320",
+  "Deldor_commit": "316054ec09245c0a212ad74fae08e6df3d0ef1a7",
+  "sources": {
+    "paper159.pdf": {
+      "sha256": "481eaf7730dc4d581e5270cc4d514c6ee2ec386d5af643cf914e20b4d00c59be",
+      "bytes": 1510724
+    },
+    "Model.lean": {
+      "sha256": "35a9de981b6ca7c218f86848167e3c369d37474653f966a2c716bf822ff2101e",
+      "bytes": 1073
+    },
+    "Conclusions.lean": {
+      "sha256": "db1b84d9dfc899abaf754be06c83fe99bc999d29556b6d3ef431b3607c89d603",
+      "bytes": 1743
+    },
+    "Pedro-PHASE-II.md": {
+      "sha256": "26ceb842d2e2522b460605d90fa383192cd8bef1c331e1a766c5f494bfa487f4",
+      "bytes": 25030
+    },
+    "EnvelopeCapacity.md": {
+      "sha256": "9176f015e32d217d859b77e96a2d8332dc9ed76297cad7fd5d80f4b44e4bec76",
+      "bytes": 8467
+    },
+    "WeightedBootstrap.lean": {
+      "sha256": "f2b068e7c2b91b69876805715a2a7d421e05def56e8e2881a2af532e38755006",
+      "bytes": 16473
+    },
+    "three-agent.txt": {
+      "sha256": "c6fa4d2d0bd8b3c5ef47e584b8e5f1767667fe0753870424cd77761dd45bbb87",
+      "bytes": 31290
+    },
+    "lower-agent.txt": {
+      "sha256": "53dfc4f660c33492fdcdcf2dc9e50ab187d2bf71d5bb8f33e1f1b4d1f1d73883",
+      "bytes": 33186
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "outer_area": "206427919027/678822400000",
+  "joint_area": "120829218185171/600000000000000",
+  "height_length": "1/400",
+  "old_mean_section": "35725133/80000000",
+  "common_single_area": "35549149/80000000",
+  "effective_base_buffered_lower_bound": "304102001/1000000000",
+  "root_squared_margin": "11097656891014076485933/53999982508800000000000000",
+  "finite_mesh": 1000000000000,
+  "finite_base_lower_bound": "152051/500000",
+  "outer_dimension": 20000,
+  "total_dimension": 40000,
+  "effective_density_target": "3041/10000",
+  "volume_lower_bound_description": "volume > (3041/10000)^20000",
+  "bernoulli_multiplier": "30969/30410",
+  "old_density_comparison_margin": "959/25000000",
+  "status": "Exact scalar checks plus ordinary proof; no full Lean claim."
+}

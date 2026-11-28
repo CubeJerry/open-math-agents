@@ -1,0 +1,5 @@
+'Erdos142BlockCertificate.card_three_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142BlockCertificate.natCard_three_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142BlockCertificate.SignedRational.natCard_signed_rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

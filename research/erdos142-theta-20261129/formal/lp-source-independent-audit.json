@@ -1,0 +1,26 @@
+{
+  "input": "/tmp/erdos142-theta-root/lp-source-certificate.json",
+  "input_sha256": "6a1776e14d1a7b4c47833a23bfa06bf2d2865fc8c798ec8de55f3b92dbeead50",
+  "status": "PASS exact independent arithmetic and omitted-case audit",
+  "lower_intervals": 173,
+  "upper_intervals": 33,
+  "rectangles": 239,
+  "closed_ll_incidence_count": 1617,
+  "strict_ll_incidence_count": 1617,
+  "direct_angular_branch_checks": 3234,
+  "minimum_ll_constraint_slack": "13/10000000000",
+  "minimum_height_gap": "1/5000000",
+  "max_source_height": "5844249/10000000",
+  "source_potential_coefficient_sufficient": "150000000000002",
+  "area_in_E0_square": "246008446102725931/1200000000000000000",
+  "area_decimal": 0.20500703841893828,
+  "notes": [
+    "All interval endpoints are treated as open; closed overlap checks are conservative.",
+    "Positive height carry can only be LL->U; LH needs midpoint above 3/4, HH above 1, and carries >=2 are excluded by heights in (0,1).",
+    "Local lower and upper signed angular inequalities match the checked lower_width_jensen and upper_width_jensen hypotheses.",
+    "Translation preserves AP relations; the translated source is intersected with outer envelopes, and restriction preserves its potential inequality.",
+    "All translated rectangles have disjoint interiors and lie in the canonical square, so the exact clipped rectangle sum has no multiplicity.",
+    "Nonuniform source intervals and missing support cause no additional case: equal endpoint interval gives same midpoint interval under zero carry; different intervals are separated by the positive minimum gap.",
+    "This audit does not establish outer-envelope no-upward properties, integrated outer-cell volume, or a fully formal four-dimensional Roth transfer."
+  ]
+}

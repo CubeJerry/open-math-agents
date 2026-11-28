@@ -1,0 +1,3 @@
+'Erdos142SignedLowerBound.r_three_eventual_of_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SignedLowerBound.r_three_eventual_epsilon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SignedLowerBound.leading_constant_lt_three_tenths' depends on axioms: [propext, Classical.choice, Quot.sound]

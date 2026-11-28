@@ -1,0 +1,16 @@
+{
+  "status": "PASS: independently recomputed all 17 exact bin areas and bounds",
+  "source_sha256": "6a1776e14d1a7b4c47833a23bfa06bf2d2865fc8c798ec8de55f3b92dbeead50",
+  "rectangles": 239,
+  "bins": 17,
+  "base_area": "206427919027/678822400000",
+  "base_gain": "231590243/16000000000000",
+  "effective_base": "258047180709107019/848528000000000000",
+  "target": "6082231/20000000",
+  "target_margin": "15410707019/848528000000000000",
+  "minimum_square_margin": "3239146657/48000000000000000000",
+  "uniform_effective_base_loss_allowance": "1/10000000000",
+  "explicit_even_d": 268435456,
+  "partial_binomial_lower_bound_decimal": 4797358.710198459,
+  "parity_penalty_denominator": 131072
+}

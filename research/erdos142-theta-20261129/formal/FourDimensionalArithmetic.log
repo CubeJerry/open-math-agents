@@ -1,0 +1,11 @@
+'Erdos142FourDimensionalArithmetic.shoelace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FourDimensionalArithmetic.gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FourDimensionalArithmetic.gain_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FourDimensionalArithmetic.volume_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FourDimensionalArithmetic.ideal_volume_gt_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FourDimensionalArithmetic.target_gt_product_optimum_squared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos142FourDimensionalArithmetic.ideal_volume_gt_product_optimum_squared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
