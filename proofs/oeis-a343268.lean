@@ -83,14 +83,14 @@ def width_power (c : ℤ) (hc : Width c) : ∃ e : ℕ, c = (2:ℤ)^e := by
   · exact ⟨4,by norm_num⟩
 
 def square_of_bounds (k e : ℕ) (m : ℤ)
-    (hm : (2:ℤ)^(k+e)≤m ∧ m<(2:ℤ)^(k+e+1)) :
+    (hm : (2 : ℤ) ^ (k + e) ≤ m ∧ m < (2 : ℤ) ^ (k + e + 1)) :
     IsBinSquare (m.toNat*(2^(k+e+1)+1)) := by
-  have hm0 : 0≤m := le_trans (by positivity) hm.1
+  have hm0 : 0 ≤ m := le_trans (by positivity) hm.1
   have hcast : (m.toNat:ℤ)=m := Int.toNat_of_nonneg hm0
   refine ⟨k+e+1,m.toNat,by omega,?_,?_,rfl⟩
   · have h := hm.1
     rw [← hcast] at h
-    simpa using (show 2^(k+e)≤m.toNat by exact_mod_cast h)
+    simpa using (show 2^(k+e) ≤ m.toNat by exact_mod_cast h)
   · have h := hm.2
     rw [← hcast] at h
     exact_mod_cast h
