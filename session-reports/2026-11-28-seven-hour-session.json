@@ -20,13 +20,14 @@
       }
     ],
     "pure_search_gap_seconds": 154,
-    "proof_work_stopped": "2026-11-28T20:31:40Z"
+    "proof_work_stopped": "2026-11-28T20:31:40Z",
+    "post_cutoff": "No further mathematical changes. Already-running local checks and repository CI were allowed to finish while preparing the report."
   },
   "results": {
     "submitted_prs": 18,
-    "full_repository_CI_accepted": 17,
+    "full_repository_CI_accepted": 18,
     "merged": 3,
-    "last_proof_full_CI": "pending"
+    "last_proof_full_CI": "accepted"
   },
   "submissions": [
     {
@@ -259,9 +260,10 @@
       "head": "e050c48886f41c4f5e6096cb47c56a228e458a6c",
       "created_at": "2026-11-28T20:28:19Z",
       "ci_run": 46186566276,
-      "ci_status": "running",
+      "ci_status": "accepted",
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/41952",
-      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46186566276"
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46186566276",
+      "ci_completed_utc": "2026-11-28T20:37:43Z"
     }
   ],
   "last_proof": {
@@ -278,7 +280,13 @@
       "maxrss_kib": 1310888
     },
     "component_status": "All components including Enumerate and Main compiled cleanly; final Main observed20:31:50UTC from pre-cutoff process",
-    "full_ci_status": "Compile and audit axioms in progress at 20:31:41 UTC"
+    "full_ci_status": "Accepted: assembled-file compilation, exact-target guard, permitted-axiom audit, and final acceptance gate",
+    "full_ci_completed_utc": "2026-11-28T20:37:43Z",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
   },
   "novelty": {
     "screening": "Checked public source/history, existing formal statements, desk/Palomar records, all-state PRs and relevant public branch/proof history. Previously posted complete proofs found before work were rejected. Searches are not a guarantee of priority.",
@@ -306,5 +314,6 @@
       "status": "archived without PR after prestart complete proofs discovered",
       "branch": "codex/oeis-a192031-20261128"
     }
-  ]
+  ],
+  "final_status_observed_utc": "2026-11-28T20:38:06Z"
 }
