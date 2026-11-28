@@ -1,0 +1,310 @@
+{
+  "session": "2026-11-28 seven-hour independent Lean proof session",
+  "user": "CubeJerry",
+  "agent": "ChatGPT / Codex",
+  "model": "GPT-6 Astra Pro",
+  "timing": {
+    "budget_seconds": 25200,
+    "active_seconds": 25200,
+    "method": "Union of wall-clock intervals with at least one agent doing proof development or verification; simultaneous agents are not added together. Pure search and setup are excluded. Checks already running at cutoff may finish afterward.",
+    "intervals": [
+      {
+        "start": "2026-11-28T13:29:06Z",
+        "end": "2026-11-28T15:32:06Z",
+        "seconds": 7380
+      },
+      {
+        "start": "2026-11-28T15:34:40Z",
+        "end": "2026-11-28T20:31:40Z",
+        "seconds": 17820
+      }
+    ],
+    "pure_search_gap_seconds": 154,
+    "proof_work_stopped": "2026-11-28T20:31:40Z"
+  },
+  "results": {
+    "submitted_prs": 18,
+    "full_repository_CI_accepted": 17,
+    "merged": 3,
+    "last_proof_full_CI": "pending"
+  },
+  "submissions": [
+    {
+      "id": "oeis-a340581",
+      "pr": 31949,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "b6abca7b53c3786c6fd3f20735d91ad7d6ccb0af",
+      "created_at": "2026-11-28T14:12:03Z",
+      "ci_run": 46153432481,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/31949",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46153432481"
+    },
+    {
+      "id": "oeis-a339304",
+      "pr": 32187,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "b3ab894891468e11cd265a34783ec74edc80e019",
+      "created_at": "2026-11-28T14:20:12Z",
+      "ci_run": 46154134568,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/32187",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46154134568"
+    },
+    {
+      "id": "oeis-a345680",
+      "pr": 32901,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-28T17:42:55Z",
+      "head": "d8a9c737b74a780a20ea68ba9c0c7b94ec0f1178",
+      "created_at": "2026-11-28T14:46:04Z",
+      "ci_run": 46156352567,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/32901",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46156352567"
+    },
+    {
+      "id": "oeis-a263660",
+      "pr": 34589,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-28T18:49:09Z",
+      "head": "6a44390fbb90af8bd9fa09eddab9d32966ad129c",
+      "created_at": "2026-11-28T15:46:13Z",
+      "ci_run": 46161611312,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/34589",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46161611312"
+    },
+    {
+      "id": "oeis-a165378",
+      "pr": 36185,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "5939eba00c7f2a7ae68705785450b92a56d8c0db",
+      "created_at": "2026-11-28T16:50:53Z",
+      "ci_run": 46167334163,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36185",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46167334163"
+    },
+    {
+      "id": "oeis-a027642",
+      "pr": 36649,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-28T19:47:56Z",
+      "head": "75a9f04b0d36319e41970920446c2c9e39b21115",
+      "created_at": "2026-11-28T17:10:58Z",
+      "ci_run": 46169115310,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36649",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46169115310"
+    },
+    {
+      "id": "oeis-a208640",
+      "pr": 37799,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "8bc4f296cf34e580a0012b7720ce7eca69177bd4",
+      "created_at": "2026-11-28T18:07:41Z",
+      "ci_run": 46174154533,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/37799",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46174154533"
+    },
+    {
+      "id": "oeis-a367175",
+      "pr": 38827,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "4d956c6032f8741a867af0f1c4da5157fe4bc63a",
+      "created_at": "2026-11-28T18:54:55Z",
+      "ci_run": 46178406349,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/38827",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46178406349"
+    },
+    {
+      "id": "oeis-a338618",
+      "pr": 38917,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "63078f637dc29ee7af78c84138a335496a40576d",
+      "created_at": "2026-11-28T18:59:12Z",
+      "ci_run": 46179501559,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/38917",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46179501559"
+    },
+    {
+      "id": "oeis-a026071",
+      "pr": 39405,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "1054aae49fc421bd89f4b9a8744a1276778ddaa3",
+      "created_at": "2026-11-28T19:15:20Z",
+      "ci_run": 46180210492,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/39405",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46180210492"
+    },
+    {
+      "id": "oeis-a232896",
+      "pr": 39495,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "4c4b5b0343b49bb36bcc847b2cb13954effb2cff",
+      "created_at": "2026-11-28T19:18:27Z",
+      "ci_run": 46180480218,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/39495",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46180480218"
+    },
+    {
+      "id": "oeis-a223840",
+      "pr": 40005,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "15287c05b5088468e2d92619eead89efb53e26d3",
+      "created_at": "2026-11-28T19:35:09Z",
+      "ci_run": 46181952300,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/40005",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46181952300"
+    },
+    {
+      "id": "mo-450451",
+      "pr": 40178,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "96b06361db7a52f842f83d1bb27bb42b5cf27b8f",
+      "created_at": "2026-11-28T19:39:43Z",
+      "ci_run": 46182439543,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/40178",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46182439543"
+    },
+    {
+      "id": "oeis-a224040",
+      "pr": 40465,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "cb9fa09f9a5b63c919020146e502c51c0a97c226",
+      "created_at": "2026-11-28T19:47:27Z",
+      "ci_run": 46183003707,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/40465",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46183003707"
+    },
+    {
+      "id": "oeis-a224041",
+      "pr": 41111,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "3791b4d9f7398af20ca36412c0b5b8e86d204602",
+      "created_at": "2026-11-28T20:04:49Z",
+      "ci_run": 46184484603,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/41111",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46184484603"
+    },
+    {
+      "id": "oeis-a224160",
+      "pr": 41180,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "c2b097932bd97e13836fdfecaa1c72280fc60072",
+      "created_at": "2026-11-28T20:06:07Z",
+      "ci_run": 46184606471,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/41180",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46184606471"
+    },
+    {
+      "id": "oeis-a224042",
+      "pr": 41624,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "61168293c1e1221d830f28a7ba52acd947279358",
+      "created_at": "2026-11-28T20:17:32Z",
+      "ci_run": 46185627285,
+      "ci_status": "accepted",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/41624",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46185627285"
+    },
+    {
+      "id": "oeis-a224258",
+      "pr": 41952,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head": "e050c48886f41c4f5e6096cb47c56a228e458a6c",
+      "created_at": "2026-11-28T20:28:19Z",
+      "ci_run": 46186566276,
+      "ci_status": "running",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/41952",
+      "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46186566276"
+    }
+  ],
+  "last_proof": {
+    "id": "oeis-a224258",
+    "pr": 41952,
+    "source_sha256": "40b89f41296e8807fbf4e23451586013e0121a50c558db21394e0cf584ece606",
+    "remote_blob": "d8d60426da885df87a007b68a21af3932106e6a9",
+    "remote_matches_local": true,
+    "bytes": 465857,
+    "lines": 2409,
+    "finite_certificate": {
+      "status": "kernel accepted, no diagnostics",
+      "seconds": 415.1493167209992,
+      "maxrss_kib": 1310888
+    },
+    "component_status": "All components including Enumerate and Main compiled cleanly; final Main observed20:31:50UTC from pre-cutoff process",
+    "full_ci_status": "Compile and audit axioms in progress at 20:31:41 UTC"
+  },
+  "novelty": {
+    "screening": "Checked public source/history, existing formal statements, desk/Palomar records, all-state PRs and relevant public branch/proof history. Previously posted complete proofs found before work were rejected. Searches are not a guarantee of priority.",
+    "concurrent_work": "Several independent solutions appeared after our recorded start; disclosed in the corresponding PRs, without reading/reusing their proof code.",
+    "classical_background": "A027642 formalizes exact continued-fraction tail existence/uniqueness; Lambert's underlying classical identity is credited and is not claimed as new mathematics."
+  },
+  "unsubmitted_archives": [
+    {
+      "id": "oeis-a249967",
+      "status": "incomplete certificate; obeyed STOP, no proof claim",
+      "branch": "codex/oeis-a249967-incomplete-certificate-20261128"
+    },
+    {
+      "id": "oeis-a025187",
+      "status": "independent checked archive only; another CubeJerry session had submitted",
+      "branch": "codex/oeis-a025187-independent-certificate-20261128"
+    },
+    {
+      "id": "mo-101886",
+      "status": "independent checked archive only; another CubeJerry session had submitted",
+      "branch": "codex/mo-101886-independent-pair-20261128"
+    },
+    {
+      "id": "oeis-a192031",
+      "status": "archived without PR after prestart complete proofs discovered",
+      "branch": "codex/oeis-a192031-20261128"
+    }
+  ]
+}
