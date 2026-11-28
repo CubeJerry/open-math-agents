@@ -1,0 +1,59 @@
+{
+  "a249967-separate-probe-status.json": {
+    "module": "A249967ProbeSeparate",
+    "exit": 0,
+    "elapsed_seconds": 78.21700072288513,
+    "maxrss_kib": 2173308,
+    "observed_peak_kib": 2164544,
+    "stopped": null
+  },
+  "a249967-separate-full-status.json": {
+    "module": "A249967Certificate",
+    "exit": -15,
+    "elapsed_seconds": 1800.5398268699646,
+    "maxrss_kib": 2186692,
+    "observed_peak_kib": 2174396,
+    "stopped": "time"
+  },
+  "a249967-window-probe-status.json": {
+    "module": "A249967ProbeWindow",
+    "exit": 0,
+    "elapsed_seconds": 40.07686400413513,
+    "maxrss_kib": 1863588,
+    "observed_peak_kib": 1840412,
+    "stopped": null
+  },
+  "a249967-window-full-status.json": {
+    "module": "A249967CertificateFast",
+    "exit": 130,
+    "elapsed_seconds": 410.91242003440857,
+    "observed_peak_kib": 3105752,
+    "last_rss_kib": 1251768,
+    "last_heartbeat_utc": "2026-11-28T19:00:44.089098+00:00",
+    "stopped": "desk_settled_http410",
+    "stop_recorded_utc": "2026-11-28T19:00:50.771769+00:00",
+    "note": "Root relayed HTTP410 with stop:true,status:settled from a249967-beat-1902.json. Terminated exec session16697 immediately with Ctrl-C; tool confirmed exit130. Last heartbeat gives elapsed and sampled peak; no completed compiler verdict."
+  },
+  "a249967-window-full-manifest.json": {
+    "recorded": "2026-11-28T18:54:06.502236+00:00",
+    "session": 16697,
+    "files": {
+      "fc/A249967CertificateFast.lean": {
+        "bytes": 288282,
+        "sha256": "4d28796107a655ca89c5f7805545e53a70ec91f684dea8bce4a42c66af4280ae"
+      },
+      "fc/A249967WindowMask.lean": {
+        "bytes": 2414,
+        "sha256": "b385ad16dd16049bf44739f40a7e1ef84fd599d22b4be773beb530cb061af127"
+      },
+      "fc/A249967FastCheck.lean": {
+        "bytes": 1043,
+        "sha256": "1b872eb6309d6b49f52f99a7a74012e13878049bfe6e425483b71802a36f5969"
+      },
+      "repo/proofs/oeis-a249967.lean": {
+        "bytes": 492778,
+        "sha256": "32eee0f2919c82b0a5f385c37312c16d0569114d169b69a050530af85622d181"
+      }
+    }
+  }
+}
