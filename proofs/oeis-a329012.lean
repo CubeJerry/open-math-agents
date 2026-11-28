@@ -191,7 +191,6 @@ theorem repeated_sixes (L : ℕ) (hL : 0 < L) :
 
 end A329012Proof
 
-theorem OMA.solution : ∀ L : ℕ, 0 < L →
-    ∃ n : ℕ, 0 < n ∧ HasRepeatedDigits (a n) L := by
+theorem OMA.solution : type_of% @OMA.S_oeis_a329012.main := by
   intro L hL
   exact ⟨5 ^ (L + 2), by positivity, A329012Proof.repeated_sixes L hL⟩
